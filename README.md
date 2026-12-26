@@ -1,17 +1,13 @@
-## Welcome to My Profile
+## 👋 Hi, I'm Shubham Raj
 
-## 💫 About Me
+**B.Tech CSE (Artificial Intelligence)** student, graduating in 2027. I'm building my skills in full-stack development and applied AI, with a focus on software that works beyond the demo.
 
-I'm **Shubham Raj**, a B.Tech CSE (Artificial Intelligence) student — working at the intersection of full-stack development and applied AI.
-
-My focus is on building systems that hold up in production, not just models that perform well in a notebook — which means treating architecture, deployment, and real-world constraints as first-class concerns, not afterthoughts.
-
-**Currently:**
+**Currently**
 - 🔨 Strengthening full-stack fundamentals with the MERN stack
-- 🧮 Building a strong Data Structures & Algorithms foundation
-- 🤖 Exploring how MLOps and modern AI tooling fit into production software
+- 🧮 Practising Data Structures & Algorithms in Java
+- 🤖 Exploring MLOps and modern AI tools in real applications
 
-**🎯 Open to:** Full-Stack Engineering and AI/ML Engineering internship opportunities
+🎯 **Open to Full-Stack and AI/ML Engineering internships**
 
 
 ## 🛠️ Tech Stack
